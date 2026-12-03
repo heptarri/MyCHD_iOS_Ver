@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Xcode user settings and build products
+xcuserdata/
+*.xcuserstate
+build/
+DerivedData/
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Local configuration and signing credentials
+.local/
+.env
+.env.*
+!.env.example
+*.local.xcconfig
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile

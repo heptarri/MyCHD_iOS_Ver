@@ -1,0 +1,633 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		165746DDDFCF24D1983CEAD5 /* MyCHU/Resources/AcademicPageState.js in Resources */ = {isa = PBXBuildFile; fileRef = 968E05E23FC58A09C776D261 /* MyCHU/Resources/AcademicPageState.js */; };
+		20120B54C320958F35D0A932 /* MyCHU/Resources/EAMSGuard.js in Resources */ = {isa = PBXBuildFile; fileRef = 5CFDC24731FA5A41C1A7EB2A /* MyCHU/Resources/EAMSGuard.js */; };
+		2058AD8FC8A6398D032CD5AE /* MyCHU/Views/AcademicViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428EE106F65B269BB3988C55 /* MyCHU/Views/AcademicViews.swift */; };
+		3746514E3E9E58DE3FD26A40 /* MyCHU/Resources/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E7C1D08CFBC83E3DFFEE3D7C /* MyCHU/Resources/PrivacyInfo.xcprivacy */; };
+		3A0B0C4AE18358F1B1D343C0 /* MyCHU/Services/AcademicSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF75ED62C13EAE36706CF8A5 /* MyCHU/Services/AcademicSync.swift */; };
+		3EE293A517210598ED2C4B18 /* MyCHU/Resources/EAMSOpen.js in Resources */ = {isa = PBXBuildFile; fileRef = 2A605DDC51B58DD6693C7AD2 /* MyCHU/Resources/EAMSOpen.js */; };
+		4CC2DEC7063CC4F35B7F4A84 /* MyCHU/Resources/AcademicTables.js in Resources */ = {isa = PBXBuildFile; fileRef = C8D960A44591361A7F7AAFA7 /* MyCHU/Resources/AcademicTables.js */; };
+		4D4CC5F866CEFDFF7277E031 /* MyCHU/Models/ServiceCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A2C0BF9329E6B2FFEEDE47 /* MyCHU/Models/ServiceCatalog.swift */; };
+		590F737FAD19F16BC7458560 /* MyCHU/Services/AcademicStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C877E5D5DCBFB76DB97439 /* MyCHU/Services/AcademicStore.swift */; };
+		63D4F97443F905E19E861E9B /* MyCHU/Views/Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80779599E4F23BAD2089161E /* MyCHU/Views/Components.swift */; };
+		786CE02B85D0881F3A83384A /* MyCHU/Views/ServicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7DA8B5665842F3E489F0D30 /* MyCHU/Views/ServicesView.swift */; };
+		78A6218610CAC8FAE8E1F8F6 /* MyCHU/Services/ScheduleParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933E8E8B22E606E75EEDD549 /* MyCHU/Services/ScheduleParser.swift */; };
+		7F1245321537C2F6C4BAD5B9 /* MyCHU/Models/CampusModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796EEF45003C0C20B1B4D8B6 /* MyCHU/Models/CampusModels.swift */; };
+		82A5188A30E699AA76B4E2DF /* MyCHU/Views/NativeSyncViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2ADB142C2AAEBBFDF5B96A /* MyCHU/Views/NativeSyncViews.swift */; };
+		840B9E5F5D26733C7F16667B /* MyCHU/Views/BrowserScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BD372B505E9FE4583A31C6E /* MyCHU/Views/BrowserScreen.swift */; };
+		84555641054DD06D87AEF28D /* MyCHU/Services/NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1345E5889BF70063CCE9188D /* MyCHU/Services/NotificationService.swift */; };
+		855147B48B0E54886BDD24DC /* MyCHU/App/MyCHUApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45E40B0C0B97E06E4C85FE75 /* MyCHU/App/MyCHUApp.swift */; };
+		8B890D9D1394D14677E45BF6 /* MyCHU/Resources/EAMSSnapshot.js in Resources */ = {isa = PBXBuildFile; fileRef = 8A317A698FCB997E29718D3E /* MyCHU/Resources/EAMSSnapshot.js */; };
+		99342BC31BE53B49F54FF2DB /* MyCHUTests/AcademicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FFD7FAA122BE2882FDCA715 /* MyCHUTests/AcademicTests.swift */; };
+		9C53C20476FC856855F8DD6E /* MyCHUUITests/NativeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98BFC1666AE42BEC7C3379B4 /* MyCHUUITests/NativeUITests.swift */; };
+		9F11FB11579C97FA2ABAD539 /* MyCHU/Resources/Campuses.json in Resources */ = {isa = PBXBuildFile; fileRef = FC9C2BC525AB9BFA7CB5D1B7 /* MyCHU/Resources/Campuses.json */; };
+		A1B2C3D4E5F6A7B8C9D0E1F2 /* MyCHU/Resources/EAMSQuery.js in Resources */ = {isa = PBXBuildFile; fileRef = A2B3C4D5E6F7A8B9C0D1E2F3 /* MyCHU/Resources/EAMSQuery.js */; };
+		A8C6DD71215B7B00210E8F9A /* MyCHU/Services/CampusBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 798F981161ECF50D587F05FC /* MyCHU/Services/CampusBrowser.swift */; };
+		B1C2D3E4F5A6B7C8D9E0F1A2 /* MyCHU/Resources/EAMSTableReady.js in Resources */ = {isa = PBXBuildFile; fileRef = B2C3D4E5F6A7B8C9D0E1F2A3 /* MyCHU/Resources/EAMSTableReady.js */; };
+		BB0000000000000000000002 /* MyCHU/Models/ChargingPileModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000001 /* MyCHU/Models/ChargingPileModels.swift */; };
+		BB0000000000000000000004 /* MyCHU/Services/ChargingPileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000003 /* MyCHU/Services/ChargingPileService.swift */; };
+		BB0000000000000000000006 /* MyCHU/Views/ChargingPileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000005 /* MyCHU/Views/ChargingPileView.swift */; };
+		BB0000000000000000000008 /* MyCHU/Resources/ChargingPileCatalog.json in Resources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* MyCHU/Resources/ChargingPileCatalog.json */; };
+		B489B188E74F132AE7390DB9 /* MyCHU/Resources/LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 627CD2F0AE3FF78123D57686 /* MyCHU/Resources/LICENSE.txt */; };
+		C3DC63BAEFC908500E45DA67 /* MyCHU/Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C12ECE0870540AD2E5107B /* MyCHU/Views/SettingsView.swift */; };
+		C81975D97F6B0D9CD85C879B /* MyCHU/Resources/EAMSReady.js in Resources */ = {isa = PBXBuildFile; fileRef = C911D1E521C36B673EB4926D /* MyCHU/Resources/EAMSReady.js */; };
+		CC79C4B2A74CA0F2E910365F /* MyCHU/Models/AcademicModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98FA4C0DD4D27306B65E091D /* MyCHU/Models/AcademicModels.swift */; };
+		CD523303FA40B1F2D01790F0 /* MyCHU/Views/TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDDECD86818A5F1B5F8170EC /* MyCHU/Views/TodayView.swift */; };
+		D1D4422CF26E263914802BF8 /* MyCHU/Views/ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91675F8EEFA25B293919BC7B /* MyCHU/Views/ScheduleView.swift */; };
+		D8CE8DCED8816A30ED9CB399 /* MyCHU/Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 177791BBAC8F993E429CC191 /* MyCHU/Resources/Assets.xcassets */; };
+		DF7F0ED87B8C21C5305B4494 /* MyCHU/Views/CampusMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9238F325F045589A1E6F331 /* MyCHU/Views/CampusMapView.swift */; };
+		EDCA91601FF4FBB6424BDFBD /* MyCHU/Services/CalendarExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E90A5AA2895E29195FCF1EA /* MyCHU/Services/CalendarExporter.swift */; };
+		F71B75982AA91AC0EC18F503 /* MyCHU/Resources/EAMSSemesters.js in Resources */ = {isa = PBXBuildFile; fileRef = 6015A937EFA159805181818E /* MyCHU/Resources/EAMSSemesters.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D799BAE6088A90139B415FCC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0E8A3AD980EC179856012B7E;
+			remoteInfo = MyCHU;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0E90A5AA2895E29195FCF1EA /* MyCHU/Services/CalendarExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Services/CalendarExporter.swift; sourceTree = SOURCE_ROOT; };
+		1345E5889BF70063CCE9188D /* MyCHU/Services/NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Services/NotificationService.swift; sourceTree = SOURCE_ROOT; };
+		177791BBAC8F993E429CC191 /* MyCHU/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = MyCHU/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		1BD372B505E9FE4583A31C6E /* MyCHU/Views/BrowserScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/BrowserScreen.swift; sourceTree = SOURCE_ROOT; };
+		2A605DDC51B58DD6693C7AD2 /* MyCHU/Resources/EAMSOpen.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/EAMSOpen.js; sourceTree = SOURCE_ROOT; };
+		30A2C0BF9329E6B2FFEEDE47 /* MyCHU/Models/ServiceCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Models/ServiceCatalog.swift; sourceTree = SOURCE_ROOT; };
+		428EE106F65B269BB3988C55 /* MyCHU/Views/AcademicViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/AcademicViews.swift; sourceTree = SOURCE_ROOT; };
+		45E40B0C0B97E06E4C85FE75 /* MyCHU/App/MyCHUApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/App/MyCHUApp.swift; sourceTree = SOURCE_ROOT; };
+		46C877E5D5DCBFB76DB97439 /* MyCHU/Services/AcademicStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Services/AcademicStore.swift; sourceTree = SOURCE_ROOT; };
+		5CFDC24731FA5A41C1A7EB2A /* MyCHU/Resources/EAMSGuard.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/EAMSGuard.js; sourceTree = SOURCE_ROOT; };
+		6015A937EFA159805181818E /* MyCHU/Resources/EAMSSemesters.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/EAMSSemesters.js; sourceTree = SOURCE_ROOT; };
+		627CD2F0AE3FF78123D57686 /* MyCHU/Resources/LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/LICENSE.txt; sourceTree = SOURCE_ROOT; };
+		6D795F13C8C22E022040EE00 /* MyCHU.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = MyCHU.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FFD7FAA122BE2882FDCA715 /* MyCHUTests/AcademicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHUTests/AcademicTests.swift; sourceTree = SOURCE_ROOT; };
+		796EEF45003C0C20B1B4D8B6 /* MyCHU/Models/CampusModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Models/CampusModels.swift; sourceTree = SOURCE_ROOT; };
+		798F981161ECF50D587F05FC /* MyCHU/Services/CampusBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Services/CampusBrowser.swift; sourceTree = SOURCE_ROOT; };
+		80779599E4F23BAD2089161E /* MyCHU/Views/Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/Components.swift; sourceTree = SOURCE_ROOT; };
+		8A317A698FCB997E29718D3E /* MyCHU/Resources/EAMSSnapshot.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/EAMSSnapshot.js; sourceTree = SOURCE_ROOT; };
+		91675F8EEFA25B293919BC7B /* MyCHU/Views/ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/ScheduleView.swift; sourceTree = SOURCE_ROOT; };
+		933E8E8B22E606E75EEDD549 /* MyCHU/Services/ScheduleParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Services/ScheduleParser.swift; sourceTree = SOURCE_ROOT; };
+		968E05E23FC58A09C776D261 /* MyCHU/Resources/AcademicPageState.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/AcademicPageState.js; sourceTree = SOURCE_ROOT; };
+		98BFC1666AE42BEC7C3379B4 /* MyCHUUITests/NativeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHUUITests/NativeUITests.swift; sourceTree = SOURCE_ROOT; };
+		98FA4C0DD4D27306B65E091D /* MyCHU/Models/AcademicModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Models/AcademicModels.swift; sourceTree = SOURCE_ROOT; };
+		A2B3C4D5E6F7A8B9C0D1E2F3 /* MyCHU/Resources/EAMSQuery.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/EAMSQuery.js; sourceTree = SOURCE_ROOT; };
+		A6D19D0C953DFF5F8B9484BA /* MyCHUUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = MyCHUUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AEAE4B28CDFF08F590396BA5 /* MyCHUTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = MyCHUTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2C3D4E5F6A7B8C9D0E1F2A3 /* MyCHU/Resources/EAMSTableReady.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/EAMSTableReady.js; sourceTree = SOURCE_ROOT; };
+		BB0000000000000000000001 /* MyCHU/Models/ChargingPileModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Models/ChargingPileModels.swift; sourceTree = SOURCE_ROOT; };
+		BB0000000000000000000003 /* MyCHU/Services/ChargingPileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Services/ChargingPileService.swift; sourceTree = SOURCE_ROOT; };
+		BB0000000000000000000005 /* MyCHU/Views/ChargingPileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/ChargingPileView.swift; sourceTree = SOURCE_ROOT; };
+		BB0000000000000000000007 /* MyCHU/Resources/ChargingPileCatalog.json */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/ChargingPileCatalog.json; sourceTree = SOURCE_ROOT; };
+		B9238F325F045589A1E6F331 /* MyCHU/Views/CampusMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/CampusMapView.swift; sourceTree = SOURCE_ROOT; };
+		C8D960A44591361A7F7AAFA7 /* MyCHU/Resources/AcademicTables.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/AcademicTables.js; sourceTree = SOURCE_ROOT; };
+		C911D1E521C36B673EB4926D /* MyCHU/Resources/EAMSReady.js */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/EAMSReady.js; sourceTree = SOURCE_ROOT; };
+		CC2ADB142C2AAEBBFDF5B96A /* MyCHU/Views/NativeSyncViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/NativeSyncViews.swift; sourceTree = SOURCE_ROOT; };
+		CDDECD86818A5F1B5F8170EC /* MyCHU/Views/TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/TodayView.swift; sourceTree = SOURCE_ROOT; };
+		D7DA8B5665842F3E489F0D30 /* MyCHU/Views/ServicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/ServicesView.swift; sourceTree = SOURCE_ROOT; };
+		E5C12ECE0870540AD2E5107B /* MyCHU/Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		E7C1D08CFBC83E3DFFEE3D7C /* MyCHU/Resources/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = MyCHU/Resources/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+		EF75ED62C13EAE36706CF8A5 /* MyCHU/Services/AcademicSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCHU/Services/AcademicSync.swift; sourceTree = SOURCE_ROOT; };
+		FC9C2BC525AB9BFA7CB5D1B7 /* MyCHU/Resources/Campuses.json */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyCHU/Resources/Campuses.json; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		05A219E03BBB2EF083AE1853 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99C7943D90D870A50ADE9160 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		16678A1132D56F73C968CC5A /* MyCHUUITests */ = {
+			isa = PBXGroup;
+			children = (
+				98BFC1666AE42BEC7C3379B4 /* MyCHUUITests/NativeUITests.swift */,
+			);
+			name = MyCHUUITests;
+			sourceTree = "<group>";
+		};
+		482182478A3ECD4745BEA917 /* MyCHU */ = {
+			isa = PBXGroup;
+			children = (
+				45E40B0C0B97E06E4C85FE75 /* MyCHU/App/MyCHUApp.swift */,
+				98FA4C0DD4D27306B65E091D /* MyCHU/Models/AcademicModels.swift */,
+				796EEF45003C0C20B1B4D8B6 /* MyCHU/Models/CampusModels.swift */,
+				30A2C0BF9329E6B2FFEEDE47 /* MyCHU/Models/ServiceCatalog.swift */,
+				46C877E5D5DCBFB76DB97439 /* MyCHU/Services/AcademicStore.swift */,
+				EF75ED62C13EAE36706CF8A5 /* MyCHU/Services/AcademicSync.swift */,
+				0E90A5AA2895E29195FCF1EA /* MyCHU/Services/CalendarExporter.swift */,
+				798F981161ECF50D587F05FC /* MyCHU/Services/CampusBrowser.swift */,
+				1345E5889BF70063CCE9188D /* MyCHU/Services/NotificationService.swift */,
+				933E8E8B22E606E75EEDD549 /* MyCHU/Services/ScheduleParser.swift */,
+				428EE106F65B269BB3988C55 /* MyCHU/Views/AcademicViews.swift */,
+				1BD372B505E9FE4583A31C6E /* MyCHU/Views/BrowserScreen.swift */,
+				B9238F325F045589A1E6F331 /* MyCHU/Views/CampusMapView.swift */,
+				80779599E4F23BAD2089161E /* MyCHU/Views/Components.swift */,
+				CC2ADB142C2AAEBBFDF5B96A /* MyCHU/Views/NativeSyncViews.swift */,
+				91675F8EEFA25B293919BC7B /* MyCHU/Views/ScheduleView.swift */,
+				D7DA8B5665842F3E489F0D30 /* MyCHU/Views/ServicesView.swift */,
+				E5C12ECE0870540AD2E5107B /* MyCHU/Views/SettingsView.swift */,
+				CDDECD86818A5F1B5F8170EC /* MyCHU/Views/TodayView.swift */,
+				177791BBAC8F993E429CC191 /* MyCHU/Resources/Assets.xcassets */,
+				968E05E23FC58A09C776D261 /* MyCHU/Resources/AcademicPageState.js */,
+				C8D960A44591361A7F7AAFA7 /* MyCHU/Resources/AcademicTables.js */,
+				FC9C2BC525AB9BFA7CB5D1B7 /* MyCHU/Resources/Campuses.json */,
+				5CFDC24731FA5A41C1A7EB2A /* MyCHU/Resources/EAMSGuard.js */,
+				2A605DDC51B58DD6693C7AD2 /* MyCHU/Resources/EAMSOpen.js */,
+				C911D1E521C36B673EB4926D /* MyCHU/Resources/EAMSReady.js */,
+				6015A937EFA159805181818E /* MyCHU/Resources/EAMSSemesters.js */,
+				8A317A698FCB997E29718D3E /* MyCHU/Resources/EAMSSnapshot.js */,
+				A2B3C4D5E6F7A8B9C0D1E2F3 /* MyCHU/Resources/EAMSQuery.js */,
+				B2C3D4E5F6A7B8C9D0E1F2A3 /* MyCHU/Resources/EAMSTableReady.js */,
+				BB0000000000000000000001 /* MyCHU/Models/ChargingPileModels.swift */,
+				BB0000000000000000000003 /* MyCHU/Services/ChargingPileService.swift */,
+				BB0000000000000000000005 /* MyCHU/Views/ChargingPileView.swift */,
+				BB0000000000000000000007 /* MyCHU/Resources/ChargingPileCatalog.json */,
+				627CD2F0AE3FF78123D57686 /* MyCHU/Resources/LICENSE.txt */,
+				E7C1D08CFBC83E3DFFEE3D7C /* MyCHU/Resources/PrivacyInfo.xcprivacy */,
+			);
+			name = MyCHU;
+			sourceTree = "<group>";
+		};
+		8B7A6DECC0651D269EA794C7 /* MyCHUTests */ = {
+			isa = PBXGroup;
+			children = (
+				6FFD7FAA122BE2882FDCA715 /* MyCHUTests/AcademicTests.swift */,
+			);
+			name = MyCHUTests;
+			sourceTree = "<group>";
+		};
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				482182478A3ECD4745BEA917 /* MyCHU */,
+				8B7A6DECC0651D269EA794C7 /* MyCHUTests */,
+				16678A1132D56F73C968CC5A /* MyCHUUITests */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6D795F13C8C22E022040EE00 /* MyCHU.app */,
+				AEAE4B28CDFF08F590396BA5 /* MyCHUTests.xctest */,
+				A6D19D0C953DFF5F8B9484BA /* MyCHUUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A06C5E2DA34E686D888A695 /* MyCHUTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BECB265224D91761C05FDA33 /* Build configuration list for PBXNativeTarget "MyCHUTests" */;
+			buildPhases = (
+				9F3002A5D69B22D357A58AA9 /* Sources */,
+				99C7943D90D870A50ADE9160 /* Frameworks */,
+				C584AE92222380FB29B6223F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE58E2B17C19600779694943 /* PBXTargetDependency */,
+			);
+			name = MyCHUTests;
+			productName = MyCHUTests;
+			productReference = AEAE4B28CDFF08F590396BA5 /* MyCHUTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0AD4B07A83E05DBD45B7FC37 /* MyCHUUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C89FC06BA9452D155609FB8 /* Build configuration list for PBXNativeTarget "MyCHUUITests" */;
+			buildPhases = (
+				163D39D31938BBA478C0E98C /* Sources */,
+				05A219E03BBB2EF083AE1853 /* Frameworks */,
+				5EB9CCB577FB52F9372C4A07 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE58E2B17C19600779694943 /* PBXTargetDependency */,
+			);
+			name = MyCHUUITests;
+			productName = MyCHUUITests;
+			productReference = A6D19D0C953DFF5F8B9484BA /* MyCHUUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		0E8A3AD980EC179856012B7E /* MyCHU */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C57128001CE614BF8549D6BB /* Build configuration list for PBXNativeTarget "MyCHU" */;
+			buildPhases = (
+				BCE16DD0260827ECF338C787 /* Sources */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				0189424A5A60FED329FA868E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyCHU;
+			productName = MyCHU;
+			productReference = 6D795F13C8C22E022040EE00 /* MyCHU.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					0A06C5E2DA34E686D888A695 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 0E8A3AD980EC179856012B7E;
+					};
+					0E8A3AD980EC179856012B7E = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "MyCHU" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* MyCHU */,
+				0A06C5E2DA34E686D888A695 /* MyCHUTests */,
+				0AD4B07A83E05DBD45B7FC37 /* MyCHUUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0189424A5A60FED329FA868E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8CE8DCED8816A30ED9CB399 /* MyCHU/Resources/Assets.xcassets in Resources */,
+				165746DDDFCF24D1983CEAD5 /* MyCHU/Resources/AcademicPageState.js in Resources */,
+				4CC2DEC7063CC4F35B7F4A84 /* MyCHU/Resources/AcademicTables.js in Resources */,
+				9F11FB11579C97FA2ABAD539 /* MyCHU/Resources/Campuses.json in Resources */,
+				20120B54C320958F35D0A932 /* MyCHU/Resources/EAMSGuard.js in Resources */,
+				3EE293A517210598ED2C4B18 /* MyCHU/Resources/EAMSOpen.js in Resources */,
+				C81975D97F6B0D9CD85C879B /* MyCHU/Resources/EAMSReady.js in Resources */,
+				F71B75982AA91AC0EC18F503 /* MyCHU/Resources/EAMSSemesters.js in Resources */,
+				8B890D9D1394D14677E45BF6 /* MyCHU/Resources/EAMSSnapshot.js in Resources */,
+				A1B2C3D4E5F6A7B8C9D0E1F2 /* MyCHU/Resources/EAMSQuery.js in Resources */,
+				B1C2D3E4F5A6B7C8D9E0F1A2 /* MyCHU/Resources/EAMSTableReady.js in Resources */,
+				BB0000000000000000000008 /* MyCHU/Resources/ChargingPileCatalog.json in Resources */,
+				B489B188E74F132AE7390DB9 /* MyCHU/Resources/LICENSE.txt in Resources */,
+				3746514E3E9E58DE3FD26A40 /* MyCHU/Resources/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EB9CCB577FB52F9372C4A07 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C584AE92222380FB29B6223F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		163D39D31938BBA478C0E98C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C53C20476FC856855F8DD6E /* MyCHUUITests/NativeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F3002A5D69B22D357A58AA9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99342BC31BE53B49F54FF2DB /* MyCHUTests/AcademicTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCE16DD0260827ECF338C787 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				855147B48B0E54886BDD24DC /* MyCHU/App/MyCHUApp.swift in Sources */,
+				CC79C4B2A74CA0F2E910365F /* MyCHU/Models/AcademicModels.swift in Sources */,
+				7F1245321537C2F6C4BAD5B9 /* MyCHU/Models/CampusModels.swift in Sources */,
+				4D4CC5F866CEFDFF7277E031 /* MyCHU/Models/ServiceCatalog.swift in Sources */,
+				590F737FAD19F16BC7458560 /* MyCHU/Services/AcademicStore.swift in Sources */,
+				3A0B0C4AE18358F1B1D343C0 /* MyCHU/Services/AcademicSync.swift in Sources */,
+				EDCA91601FF4FBB6424BDFBD /* MyCHU/Services/CalendarExporter.swift in Sources */,
+				A8C6DD71215B7B00210E8F9A /* MyCHU/Services/CampusBrowser.swift in Sources */,
+				84555641054DD06D87AEF28D /* MyCHU/Services/NotificationService.swift in Sources */,
+				78A6218610CAC8FAE8E1F8F6 /* MyCHU/Services/ScheduleParser.swift in Sources */,
+				2058AD8FC8A6398D032CD5AE /* MyCHU/Views/AcademicViews.swift in Sources */,
+				840B9E5F5D26733C7F16667B /* MyCHU/Views/BrowserScreen.swift in Sources */,
+				DF7F0ED87B8C21C5305B4494 /* MyCHU/Views/CampusMapView.swift in Sources */,
+				63D4F97443F905E19E861E9B /* MyCHU/Views/Components.swift in Sources */,
+				82A5188A30E699AA76B4E2DF /* MyCHU/Views/NativeSyncViews.swift in Sources */,
+				D1D4422CF26E263914802BF8 /* MyCHU/Views/ScheduleView.swift in Sources */,
+				786CE02B85D0881F3A83384A /* MyCHU/Views/ServicesView.swift in Sources */,
+				C3DC63BAEFC908500E45DA67 /* MyCHU/Views/SettingsView.swift in Sources */,
+				CD523303FA40B1F2D01790F0 /* MyCHU/Views/TodayView.swift in Sources */,
+				BB0000000000000000000002 /* MyCHU/Models/ChargingPileModels.swift in Sources */,
+				BB0000000000000000000004 /* MyCHU/Services/ChargingPileService.swift in Sources */,
+				BB0000000000000000000006 /* MyCHU/Views/ChargingPileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DE58E2B17C19600779694943 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0E8A3AD980EC179856012B7E /* MyCHU */;
+			targetProxy = D799BAE6088A90139B415FCC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		639A7CA24D39909E713B47F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MyCHU/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.mychu.native;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7082CC0B6FC1282FCEABD07A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MyCHU/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.mychu.native;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		942EEBBACD6C88CAE7F29B29 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.mychu.native.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyCHU.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyCHU";
+			};
+			name = Release;
+		};
+		94C1D7A82E2F92E70C5BA5D8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.mychu.native.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyCHU;
+			};
+			name = Debug;
+		};
+		9609A256A79253DD705A918E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.mychu.native.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyCHU;
+			};
+			name = Release;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FCB48D8F88BCDB0ED9FADFD7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.mychu.native.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyCHU.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyCHU";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2C89FC06BA9452D155609FB8 /* Build configuration list for PBXNativeTarget "MyCHUUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94C1D7A82E2F92E70C5BA5D8 /* Debug */,
+				9609A256A79253DD705A918E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "MyCHU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BECB265224D91761C05FDA33 /* Build configuration list for PBXNativeTarget "MyCHUTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCB48D8F88BCDB0ED9FADFD7 /* Debug */,
+				942EEBBACD6C88CAE7F29B29 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C57128001CE614BF8549D6BB /* Build configuration list for PBXNativeTarget "MyCHU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7082CC0B6FC1282FCEABD07A /* Debug */,
+				639A7CA24D39909E713B47F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
