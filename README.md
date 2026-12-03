@@ -33,8 +33,8 @@
 
 ## 界面预览和项目结构
 
-| 今日课程 | 周课表 | 校园服务 |
-| --- | --- | --- |
+| 今日课程                                                                     | 周课表                                                                  | 校园服务                                                                  |
+| ---------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | <img src="docs/screenshots/iPhone-今日-浅色.png" alt="今日课程" width="240"> | <img src="docs/screenshots/iPhone-周课表.png" alt="周课表" width="240"> | <img src="docs/screenshots/本轮-校园服务.png" alt="校园服务" width="240"> |
 
 - `MyCHU/` 存放应用入口、界面、数据模型、服务和随包资源。
@@ -61,6 +61,19 @@
 xcodebuild -project MyCHU.xcodeproj -scheme MyCHU \
   -configuration Debug -destination 'generic/platform=iOS Simulator' \
   -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build
+```
+
+也可以直接使用仓库根目录的 `Makefile`：
+
+```sh
+make build   # 构建 MyCHU（iOS Simulator，无需签名）
+make test    # 在模拟器上只运行 MyCHUTests 单元测试
+```
+
+`make test` 默认使用 `iPhone 18 Pro` 模拟器；如本机没有该模拟器，可覆盖目标：
+
+```sh
+make test SIMULATOR_DESTINATION='platform=iOS Simulator,name=iPhone 16'
 ```
 
 工程已经生成，无需运行工程生成脚本。若新增 Swift 文件需将它加入 Xcode Target，或运行 `python3 scripts/generate_project.py` 重新生成；**生成脚本会覆盖工程中的 Team / Bundle ID 等人工修改，先备份工程。**
