@@ -1,0 +1,21 @@
+owner: heptarri
+owner_type: user
+repo: MyCHD_iOS_Ver
+
+project:
+  owner: heptarri
+  number: 1
+
+branch:
+  base: main
+
+ui:
+  core:
+    adapter: codex
+
+commands:
+  build: make build
+  test: make test
+
+human_in_the_loop:
+  auto_accept_stages: false
